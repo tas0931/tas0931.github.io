@@ -233,6 +233,7 @@ footer{grid-column:1/-1;text-align:center;color:#6f6f75;font-size:12.5px;margin-
 
     <h3>News</h3>
     <ul class="news">
+      <li><time>Dec 2026</time><span>Paper on design choices for rare and unseen chest radiograph findings submitted to MIDL 2027, now under review.</span></li>
       <li><time>Oct 2026</time><span>Paper on contrastive ECG–report alignment accepted at the AgIA4BioHealth workshop, IEEE BIBM 2026.</span></li>
       <li><time>Oct 2026</time><span>Undergraduate thesis on NAFLD grading approved by the BRAC University CSE department.</span></li>
       <li><time>Oct 2026</time><span>Graduated from BRAC University with a B.Sc. in Computer Science, with Distinction.</span></li>
@@ -243,6 +244,13 @@ footer{grid-column:1/-1;text-align:center;color:#6f6f75;font-size:12.5px;margin-
   <section class="page" id="p-research">
     <h2>Research experience</h2>
     <ul class="timeline">
+      <li>
+        <h4>Evidence-Based Design Choices for Rare and Unseen Chest Radiograph Findings: A Controlled Factorial Study <span class="badge">Under review</span></h4>
+        <span class="when">2026 · Submitted to MIDL 2027 (main track)</span>
+        <p>Rare findings on chest radiographs matter clinically but have few labels, and reported gains on long tailed benchmarks usually change the encoder, the loss and the decision rule at the same time, so the source of improvement stays unclear. This study isolates each factor on NIH-CXR-LT (20 findings, 112,120 images, patient disjoint splits): five frozen encoders (ImageNet ResNet50 and DenseNet121, DINOv2, CLIP and BiomedCLIP), two heads and five losses over three seeds, giving 150 runs evaluated with patient level paired bootstrap confidence intervals and model selection on validation data only.</p>
+        <p>Self supervised DINOv2 was the only encoder to improve on the ImageNet DenseNet121 baseline both overall and on the seven rarest findings, while BiomedCLIP helped frequent findings but not rare ones. Losses changed mAP by at most 0.006, and per class Platt scaling cut calibration error from 0.33 to 0.38 down to about 0.015. For six findings held out entirely from training, prompt ensembling gave no gain, but a residual adapter trained only on seen findings raised unseen AUROC from 0.69 to 0.76.</p>
+        <div class="chips"><span class="chip num">150 controlled runs</span><span class="chip num">Rare ΔmAP +0.018 (DINOv2)</span><span class="chip num">ECE about 0.35 → 0.015</span><span class="chip num">Unseen AUROC 0.69 → 0.76</span><span class="chip">DINOv2</span><span class="chip">BiomedCLIP</span><span class="chip">Calibration</span></div>
+      </li>
       <li>
         <h4>Contrastive ECG–Report Alignment on PTB-XL: Measuring the Gap Between Learned Representations and Prompt-Based Diagnosis <span class="badge">First author</span></h4>
         <span class="when">2026 · Accepted at the AgIA4BioHealth workshop, IEEE BIBM 2026</span>
